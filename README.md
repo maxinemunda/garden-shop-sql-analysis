@@ -32,9 +32,7 @@ The database consists of six tables:
 - WHERE and ORDER BY clauses
 - Aggregate functions (COUNT, SUM, AVG, MAX, MIN)
 - GROUP BY and HAVING
-- INNER JOIN and LEFT JOIN
-- Common Table Expressions (CTEs)
-- Subqueries
+- JOIN and LEFT JOIN
 - Business data analysis
 
 ## Project Objectives
